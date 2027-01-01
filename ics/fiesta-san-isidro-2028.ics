@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Ribera del Fresno//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-fiestas-del-emigrante-2026@ribera-del-fresno.agenda
-DTSTAMP:20261231T131614Z
-DTSTART;VALUE=DATE:20260815
-DTEND;VALUE=DATE:20260816
-SUMMARY:Fiestas del Emigrante
+UID:fiesta-san-isidro-2028@ribera-del-fresno.agenda
+DTSTAMP:20270101T134713Z
+DTSTART;VALUE=DATE:20280515
+DTEND;VALUE=DATE:20280516
+SUMMARY:San Isidro
 URL:https://alvarotaiagu.github.io/plantilla-ayuntamiento-puerta-abierta-v3
- /agenda.html#evento-fiesta-fiestas-del-emigrante-2026
+ /agenda.html#evento-fiesta-san-isidro-2028
 END:VEVENT
 END:VCALENDAR

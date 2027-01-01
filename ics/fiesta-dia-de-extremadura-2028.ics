@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Ribera del Fresno//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-dia-de-extremadura-2026@ribera-del-fresno.agenda
-DTSTAMP:20261231T131614Z
-DTSTART;VALUE=DATE:20260908
-DTEND;VALUE=DATE:20260909
+UID:fiesta-dia-de-extremadura-2028@ribera-del-fresno.agenda
+DTSTAMP:20270101T134713Z
+DTSTART;VALUE=DATE:20280908
+DTEND;VALUE=DATE:20280909
 SUMMARY:Día de Extremadura
 URL:https://alvarotaiagu.github.io/plantilla-ayuntamiento-puerta-abierta-v3
- /agenda.html#evento-fiesta-dia-de-extremadura-2026
+ /agenda.html#evento-fiesta-dia-de-extremadura-2028
 END:VEVENT
 END:VCALENDAR
